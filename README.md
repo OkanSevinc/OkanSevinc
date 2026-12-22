@@ -29,8 +29,8 @@
 ### 📂 Projects
 
 - **[AdventureWorks Sales Analytics](https://github.com/OkanSevinc/adventureworks-sql-powerbi)** — SQL Server reporting layer, analytical T-SQL (window functions, RFM, cohorts), data quality checks and a Power BI star-schema model with DAX
+- **[Northwind Sales & Logistics Analytics](https://github.com/OkanSevinc/northwind-sql-powerbi)** — OLTP-to-star-schema views, sales / customer (ABC, RFM) / delivery-performance analysis and a two-fact Power BI model with DAX
 - **[Blog-Project](https://github.com/OkanSevinc/Blog-Project)** — ASP.NET Core MVC blog with a layered architecture (Entity, Data Access, Business, Core) and Entity Framework Core
-- **[Calorie-Tracking](https://github.com/OkanSevinc/Calorie-Tracking)** — Windows Forms calorie tracking app with Entity Framework and SQL Server
 
 ### 📫 Connect
 
