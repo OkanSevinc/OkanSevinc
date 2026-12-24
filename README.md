@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Okan Sevinç - Business Intelligence Specialist" width="100%"/>
+<img src="assets/header_v2.svg" alt="Okan Sevinç - Business Intelligence Specialist" width="100%"/>
 
 ### Hi, I'm Okan 👋
 
