@@ -1,4 +1,6 @@
-<h1 align="left">Hi, I'm Okan Sevinç 👋</h1>
+<img src="assets/header.svg" alt="Okan Sevinç - Business Intelligence Specialist" width="100%"/>
+
+### Hi, I'm Okan 👋
 
 **Business Intelligence Specialist** at Buzztech Yazılım A.Ş. — I turn operational data into reliable data warehouses and decision-ready Power BI reports.
 
