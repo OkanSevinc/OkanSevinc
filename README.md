@@ -12,7 +12,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-<img src="assets/stack/sqlserver.png" alt="SQL Server" title="SQL Server" height="56"/> <img src="assets/stack/tsql.png" alt="T-SQL" title="T-SQL" height="56"/> <img src="assets/stack/powerbi.png" alt="Power BI" title="Power BI" height="56"/> <img src="assets/stack/dax.png" alt="DAX" title="DAX" height="56"/> <img src="assets/stack/powerquery.png" alt="Power Query" title="Power Query" height="56"/> <img src="assets/stack/excel.png" alt="Excel" title="Excel" height="56"/> <img src="assets/stack/csharp.png" alt="C#" title="C#" height="56"/>
+<img src="assets/stack/tech_stack.png" alt="SQL Server · T-SQL · Power BI · DAX · Power Query · Excel · C#" width="100%"/>
 </p>
 
 ### 💼 What I work on
